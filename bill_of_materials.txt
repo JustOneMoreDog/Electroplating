@@ -1,0 +1,115 @@
+https://www.amazon.com/dp/B06XX25HFX?ref_=ppx_hzsearch_conn_dt_b_fed_asin_title_8 alligator clips 
+
+https://www.amazon.com/Adjustment-Quick-Charge-30V-10A-BLACK/dp/B09BFCF13Y the power supply I use.
+
+https://www.amazon.com/dp/B099NVQVBW some basic gloves. you may want an apron too just in case. It is really only needed for the making of the electrolyte. 
+
+https://www.amazon.com/dp/B0006384LI?th=1 && https://www.amazon.com/dp/B000R8E164 This is the container for the electrolyte plating that I used and built all of my jigs for. You will want to make 5L of solution and make sure to keep the lid on when you are not using it
+
+https://www.amazon.com/dp/B09YT1GLJ6 the magnetic stirrer. this ensures that the copper ions nearest to your part do not deplete. It says that it can only handle 3L but it has had 0 issues with 5L of solution. You can also use this to make your solution. Just do 1L at a time and make sure that you let each batch get a solid 5 minutes of mixing. You can use https://www.amazon.com/dp/B07P1DSRXR?th=1 to store each batch you make. I used a dedicated resin wash station to make my solution but the magnetic stir and some patience will work just as well.   
+
+https://www.amazon.com/dp/B0BQ222S6L?ref_=ppx_hzsearch_conn_dt_b_fed_asin_title_6 the copper plates that I used for doing the plating. They are not the best but they work. I would like to try ordering some of these copper plates https://www.mcmaster.com/products/copper/material~101-copper/copper-2~/super-conductive-101-102-copper-sheets-and-bars/ (specifically https://www.mcmaster.com/catalog/131/4338/89675K14) because I wonder if they will produce a better result. C101 (OFHC): This is Oxygen-Free High-Conductivity copper.4 It is refined in a vacuum to remove virtually all oxygen and impurities (5$99.99\%$ pure).6 Because there are no impurities to be left behind, the anode dissolves cleanly and "disappears" directly into the liquid without leaving a trail of black soot. If you use lower-grade copper, the tiny particles in the sludge can escape even the best anode bags. Once these tiny copper "dust" particles are floating in your solution, they are drawn to your model (the cathode) by the electrical field. They land on your part and act as "seeds." Copper plates onto these seeds faster than the rest of the model, creating tiny bumps or "nodules." I think that is what I am seeing when we do our electroplating. Nothing that the tumbler cannot solve but still. 
+
+https://www.amazon.com/dp/B07F2PHHWV this is the mesh fabric I used for making my anode bags. 
+
+https://www.amazon.com/dp/B0CC569T9J?ref_=ppx_hzsearch_conn_dt_b_fed_asin_title_4 the copper wire used to attach the part to the rotator. you do not want the allegator clips to be in the electrolyte solution or else they will get plated as well. so we use the wire to make the connection be outside of the bath.
+
+https://www.amazon.com/dp/B01N3AWGNX?ref_=ppx_hzsearch_conn_dt_b_fed_asin_title_4  this is the conductive paint
+
+https://www.amazon.com/dp/B01CP18J4A the stepper motor for rotating the part. Subject to change, the rotation mechanism is under active development. May get replaced with https://www.amazon.com/dp/B00PNEQ79Q and https://www.amazon.com/dp/B07XMM3RLF.
+
+For the DIY electrolyte solution:
+
+1. Copper Sulfate Pentahydrate (CuSO4​⋅5H2​O)
+
+The Role: The Metal Source
+
+This is the "reservoir" of copper. When dissolved, it dissociates into copper ions (Cu2+) and sulfate ions (SO42−​).
+
+    Deposition: The Cu2+ ions are what actually migrate to your part (the cathode) to be reduced into solid copper metal.
+
+    Concentration: At 200 g/L, you have a high concentration of ions, which allows for faster plating speeds without "starving" the solution near the surface of your part.
+
+https://www.amazon.com/dp/B005KECPOA?ref_=ppx_hzsearch_conn_dt_b_fed_asin_title_8 
+
+2. Sulfuric Acid (H2​SO4​)
+
+The Role: The Conductor and Stabilizer
+
+While copper sulfate provides the metal, it isn't very conductive on its own. The acid is the "engine" of the electrolyte.
+
+    Electrical Conductivity: It significantly lowers the electrical resistance of the bath. This allows the current to flow more easily at lower voltages, preventing the solution from overheating.
+
+    Anode Dissolution: It helps the copper anode dissolve at the same rate that copper is being plated onto your part, keeping the bath in balance.
+
+    Preventing Precipitation: It keeps the pH very low (acidic), which prevents the copper from reacting with water to form copper hydroxide (a sludge that would ruin the bath).
+
+    Throwing Power: It improves "throwing power," which is the ability of the solution to plate into the deep crevices and complex geometries of your resin prints.
+
+https://www.usalab.com/lab-alley-sulfuric-acid-96-acs-reagent-grade-solution-95-98-concentrated-h2so4/?em_source=google&em_adid=778472100620&em_campaign=23070935455&em_keyword&utm_term=em:google:778472100620:23070935455:&utm_term&utm_campaign=%5BSearch%5D+Lab+Equipment&utm_source=adwords&utm_medium=ppc
+
+Note that this is 95-98% concentrated and thus you will need ~28ml to get 50g. https://www.amazon.com/Borosilicate-Measuring-Cup-V-Shaped-Spout%EF%BC%8CGlass-Restaurant/dp/B0CXMX5F82 I personally just round up to 30ml per 50g needed
+
+3. Sodium Chloride (NaCl) or Hydrochloric Acid (HCl)
+
+The Role: The Catalyst and Grain Refiner
+
+Even though the amount is tiny (2–5 mg/L), chloride ions (Cl−) are arguably the most critical "secret ingredient" in a bright acid copper bath.
+
+    Anode Health: Without chloride, copper anodes can "passivate," meaning they develop a hard, non-conductive film that stops the plating process. Chloride helps keep the anode dissolving cleanly.
+
+    Grain Structure: Chloride ions act as a bridge between the copper ions and the part. This helps the copper atoms arrange themselves in a tight, fine-grained structure.
+
+    Brightness: If you eventually add "brighteners" (organic additives), they generally will not work without this specific trace amount of chloride present.
+
+https://www.amazon.com/Sodium-Chloride-Purity-Crystals-99-9/dp/B00J5YHGEA. I would also buy https://www.amazon.com/Milligram-Reloading-Calibration-Pennyweigh-MAXUS/dp/B07ZQZ962K to get the mg amount right
+
+Formula for electrolyte bath
+
+CuSO4 ; 5H2O : 200 g/L
+H2SO4 : 50 g/L
+NaCl : 2-5 mg/L
+
+----------------------
+
+Electroplating Process
+
+I use a resin printer to do my electroplating because it is extremely high quality. If I were to use a 3D printer I would probably increase the wall count, do a little sanding, some priming, and then hit it with the conductive paint. 
+
+After you have printed and painted your part you will want to let it hard cure for 24 hours. After it has cured it should have sub 10 resistance when you measure it with a multimeter 
+
+You will need to make your solution using notes above. (I should include notes about how I want to try the commercial solution and will report back with my findings.)
+
+You will need to 3D print out the jigs for holding the copper plates and the part. (Note I need an image of the copper bags from when I printed just them out. I should also include links to the CAD files).
+
+Hook the positive power to the copper plate and use alligator clip to connect both plates. (note I need an image of the setup).
+
+At this point you will have 5L of electroplating solution, the jig to hold the copper plates, the anode bags, and a conductive part.
+
+Once you have the positive to the copper and the negative to the part you will want to use multimeter to test the resistance. You should be getting sub 50. You want as low as possible. Make sure you are testing with the part fully submerged into the solution with no power from the power supply. The part may float and depending on how you connected the part to the rotator with the copper wire, it may no longer be strongly connected. Testing the resistance is a great sanity check. You should do it every 4 hours or so. As the part gets more and more coated with copper it will get heavier and sink. This should further increase conductivity and lower resistance.
+
+Important note: You can always punch a 0.4mm (is that correct???) size hole into a part of the model that nobody will see and then insert the copper wire into that hole with a little glue. Now you have the strongest connected to the part possible and when you are done electroplating you can just very carefully grind that down smooth and it will be barely noticeable. 
+
+Once you have everything setup I put the power supply to max volts and 0.4 amps. When you start outputting power it should almost instantly switch to constant current mode. It will adjust the voltage to keep the amps at 0.4. 
+
+Make sure the stir is moving the fluid around enough. You do not need a lot but any amount of moving around is great here. 
+
+Now it is just a matter of patience. I let it sit at 0.4 amps for 8 hours and then bump it to 0.8 amps for another 8 hours. 
+
+This is what the part looks like when I pull it out (image)
+
+Now we need to do some post processing. For that I use a rock tumbler https://www.amazon.com/Professional-Tumbler-Advanced-Function-Polisher/dp/B09PYR2RRT, https://www.amazon.com/dp/B011LKAYSA?th=1 these polishing mediums, and a cap full of this burnishing compound https://www.amazon.com/dp/B00OV956EQ. (I should add in a brief explanation for why these three work so well together)
+
+I put the polishing medium and the burnishing compound into the rock tumbler at low speed. I then let it tumble for 24 hours at a time.
+
+day 1 image
+
+day 2 image 
+
+day 3 image 
+
+day 4 image
+
+I then use a dremel and some polishing bits to clean up any spots that got missed. 
+
+TO-DO: Figure out a way to seal the copper and prevent it from oxidizing. 
